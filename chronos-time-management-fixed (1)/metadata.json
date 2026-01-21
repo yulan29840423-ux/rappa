@@ -1,0 +1,8 @@
+{
+  "name": "Chronos Time Management",
+  "description": "A high-performance productivity dashboard featuring task management, Pomodoro focus timers, and intelligent time analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
